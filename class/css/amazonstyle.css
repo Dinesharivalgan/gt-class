@@ -1,0 +1,48 @@
+.parent {
+    padding: 15px;
+    background-color: rgb(202, 199, 199);
+    display: flex;
+    justify-content:space-around;
+    border: solid; color:rgb(255, 255, 255); size: 1px;
+    flex-wrap: wrap;                                             
+    
+    
+    
+}
+
+
+    .child{
+    width: 300px;
+    height: 500px;
+    background-color: white;
+    border-color: rgb(202, 199, 199);
+    border-style:solid;
+    font-size: 28px;
+    color: black;
+    border-radius: 5px;
+
+
+}
+
+ .img{ width:200px;
+    height: 200px;
+    margin-top: 5px;
+    margin-left: 50px;
+
+
+ }
+
+
+ .small{
+    width: 60px;
+    height: 60px;
+    margin-left: 30px;
+    margin-top:5px;
+    border:black solid 1px;
+    border-radius: 5px;
+ }
+
+ .span{
+    font-size: 20px;
+ }
+ 

@@ -1,0 +1,86 @@
+.bg_image {
+    /* width: 1500px; */
+    height: 700px;
+    background-image: url(https://img.freepik.com/free-photo/white-smoke-black-background_23-2147611843.jpg?semt=ais_hybrid&w=740&q=80);
+    background-repeat: no-repeat;
+    background-size: 3230px;
+    background-position: center;
+    padding-left: 500px;
+    padding-top: 100px;
+}
+
+
+
+.background {
+    background-color: white;
+    margin-right: 500px;
+    padding-bottom: 25px;
+    padding-left: 5px;
+    border-radius: 15px;
+}
+
+.bg_image img {
+    width: 60px;
+    height: 60px;
+    margin-left: 20px;
+    padding-top: 30px;
+}
+
+
+.head {
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    margin-left: 20px;
+}
+
+.login {
+    font-size: 20px;
+    margin-left: 20px;
+}
+
+.bg_image input {
+    margin-left: 20px;
+    width: 250px;
+    height: 25px;
+    border-radius: 5px;
+    border-color: white;
+}
+
+.bg_image button {
+    margin-left: 20px;
+    width: 250px;
+    height: 35px;
+    border-radius: 8px;
+    background-color: rgb(135, 192, 238);
+    color: black;
+}
+
+.bg_image label {
+    margin-left: 90px;
+
+
+}
+
+
+.click input {
+    width: 250px;
+    height: 30px;
+    border-radius: 5px;
+    border-color: rgb(44, 104, 233);
+    border-radius: 10px;
+    color: blue;
+}
+
+.click p {
+    margin-left: 90px;
+}
+
+.line{
+    width: 120px;
+    display: inline-block;
+}
+
+.or{
+    color:black;
+    display: inline-block;
+}
+
